@@ -1,0 +1,25 @@
+# Xcode
+build/
+DerivedData/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+!default.pbxuser
+!default.mode1v3
+!default.mode2v3
+!default.perspectivev3
+xcuserdata/
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+
+# XcodeGen-generated project - regenerate with `xcodegen generate` instead of committing
+# (comment out if you'd rather commit the generated project as-is)
+
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.swiftpm/
+.build/

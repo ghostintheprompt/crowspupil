@@ -1,0 +1,338 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		12106015C128D4FF98A9E453 /* ShotListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4965754556FFC3A08C2A6BE /* ShotListView.swift */; };
+		35DE416535044D22A81C2DEE /* TelemetryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EDC0F66570BED110A40FC77 /* TelemetryView.swift */; };
+		57EB6C94A0C8FC36000C8482 /* ChecklistItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4805DD5723956C1F88FFF74B /* ChecklistItem.swift */; };
+		70786EF4AC16DE9C9BA6403B /* FlightTelemetry.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0B415525B65D6ECEEFCF3B1 /* FlightTelemetry.swift */; };
+		8C52CBFBAB3479587AFA5088 /* CrowsPupilApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06850FA03391221D3A031B61 /* CrowsPupilApp.swift */; };
+		9A489C444A3C9E2AE884144D /* PreflightChecklistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48F162D80B4B30046257D94A /* PreflightChecklistView.swift */; };
+		B39BCD13F88175D5EB0AB785 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7816C6CEFCD294567E1ACA1E /* RootView.swift */; };
+		C27873EC479F36DCA27497EC /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8664C6ADB73EB0697D194834 /* Theme.swift */; };
+		E48A340F1E310487D90EEB6E /* ShotPreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B34C46D028CB2D8847A342B /* ShotPreset.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		06850FA03391221D3A031B61 /* CrowsPupilApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrowsPupilApp.swift; sourceTree = "<group>"; };
+		3EDC0F66570BED110A40FC77 /* TelemetryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelemetryView.swift; sourceTree = "<group>"; };
+		4805DD5723956C1F88FFF74B /* ChecklistItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecklistItem.swift; sourceTree = "<group>"; };
+		48F162D80B4B30046257D94A /* PreflightChecklistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreflightChecklistView.swift; sourceTree = "<group>"; };
+		4B34C46D028CB2D8847A342B /* ShotPreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotPreset.swift; sourceTree = "<group>"; };
+		6447066396A1967933D263BD /* CrowsPupil.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CrowsPupil.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7816C6CEFCD294567E1ACA1E /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		8664C6ADB73EB0697D194834 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		B4965754556FFC3A08C2A6BE /* ShotListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotListView.swift; sourceTree = "<group>"; };
+		C0B415525B65D6ECEEFCF3B1 /* FlightTelemetry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightTelemetry.swift; sourceTree = "<group>"; };
+		D859716D76B4C269050CD331 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		02BC90DBDCE435F1707AF0AC /* CrowsPupil */ = {
+			isa = PBXGroup;
+			children = (
+				06850FA03391221D3A031B61 /* CrowsPupilApp.swift */,
+				D859716D76B4C269050CD331 /* Info.plist */,
+				EB9D9A0DE4E7211964D7BA79 /* Models */,
+				A0B0759EBD2A13FE8F45A1A8 /* Sources */,
+				16289F330B0B5519C78BDBDD /* Views */,
+			);
+			path = CrowsPupil;
+			sourceTree = "<group>";
+		};
+		16289F330B0B5519C78BDBDD /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				48F162D80B4B30046257D94A /* PreflightChecklistView.swift */,
+				7816C6CEFCD294567E1ACA1E /* RootView.swift */,
+				B4965754556FFC3A08C2A6BE /* ShotListView.swift */,
+				3EDC0F66570BED110A40FC77 /* TelemetryView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		3D23BA6A9D72DEB9291EC4E2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6447066396A1967933D263BD /* CrowsPupil.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A0B0759EBD2A13FE8F45A1A8 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				8664C6ADB73EB0697D194834 /* Theme.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		A34D81851A596B6385337B32 = {
+			isa = PBXGroup;
+			children = (
+				02BC90DBDCE435F1707AF0AC /* CrowsPupil */,
+				3D23BA6A9D72DEB9291EC4E2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EB9D9A0DE4E7211964D7BA79 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4805DD5723956C1F88FFF74B /* ChecklistItem.swift */,
+				C0B415525B65D6ECEEFCF3B1 /* FlightTelemetry.swift */,
+				4B34C46D028CB2D8847A342B /* ShotPreset.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		22EA6F5DE628B8304D2982A0 /* CrowsPupil */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B65246A34F56A85AAC6B5429 /* Build configuration list for PBXNativeTarget "CrowsPupil" */;
+			buildPhases = (
+				46B9DB8146C800B3FE806A11 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CrowsPupil;
+			packageProductDependencies = (
+			);
+			productName = CrowsPupil;
+			productReference = 6447066396A1967933D263BD /* CrowsPupil.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EFCBE685CD9CCB8535D7455E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = E128939D2C03965DA0F1910A /* Build configuration list for PBXProject "CrowsPupil" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = A34D81851A596B6385337B32;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3D23BA6A9D72DEB9291EC4E2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				22EA6F5DE628B8304D2982A0 /* CrowsPupil */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		46B9DB8146C800B3FE806A11 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57EB6C94A0C8FC36000C8482 /* ChecklistItem.swift in Sources */,
+				8C52CBFBAB3479587AFA5088 /* CrowsPupilApp.swift in Sources */,
+				70786EF4AC16DE9C9BA6403B /* FlightTelemetry.swift in Sources */,
+				9A489C444A3C9E2AE884144D /* PreflightChecklistView.swift in Sources */,
+				B39BCD13F88175D5EB0AB785 /* RootView.swift in Sources */,
+				12106015C128D4FF98A9E453 /* ShotListView.swift in Sources */,
+				E48A340F1E310487D90EEB6E /* ShotPreset.swift in Sources */,
+				35DE416535044D22A81C2DEE /* TelemetryView.swift in Sources */,
+				C27873EC479F36DCA27497EC /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4FA1F99D6A5425CD3602827B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		AC9E62F6CD108B609B239D5C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = CrowsPupil/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ghostintheprompt.crowspupil;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D8FF03D303AC57C6D4A67EDB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = CrowsPupil/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ghostintheprompt.crowspupil;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F1ECA21045C383082A1CED75 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B65246A34F56A85AAC6B5429 /* Build configuration list for PBXNativeTarget "CrowsPupil" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8FF03D303AC57C6D4A67EDB /* Debug */,
+				AC9E62F6CD108B609B239D5C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E128939D2C03965DA0F1910A /* Build configuration list for PBXProject "CrowsPupil" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F1ECA21045C383082A1CED75 /* Debug */,
+				4FA1F99D6A5425CD3602827B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EFCBE685CD9CCB8535D7455E /* Project object */;
+}
