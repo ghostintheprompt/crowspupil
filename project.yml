@@ -24,3 +24,23 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.ghostintheprompt.crowspupil
         TARGETED_DEVICE_FAMILY: "1,2"
+  CrowsPupilTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: CrowsPupilTests
+    dependencies:
+      - target: CrowsPupil
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ghostintheprompt.crowspupil.tests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  CrowsPupil:
+    build:
+      targets:
+        CrowsPupil: all
+        CrowsPupilTests: [test]
+    test:
+      targets:
+        - CrowsPupilTests

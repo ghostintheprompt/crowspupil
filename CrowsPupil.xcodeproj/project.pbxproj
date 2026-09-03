@@ -9,25 +9,42 @@
 /* Begin PBXBuildFile section */
 		12106015C128D4FF98A9E453 /* ShotListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4965754556FFC3A08C2A6BE /* ShotListView.swift */; };
 		35DE416535044D22A81C2DEE /* TelemetryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EDC0F66570BED110A40FC77 /* TelemetryView.swift */; };
+		4C2A334ABC084E6E6A26A69A /* DataDefaultsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 140CD1C556F0AB90FF2D1AB2 /* DataDefaultsTests.swift */; };
 		57EB6C94A0C8FC36000C8482 /* ChecklistItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4805DD5723956C1F88FFF74B /* ChecklistItem.swift */; };
 		70786EF4AC16DE9C9BA6403B /* FlightTelemetry.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0B415525B65D6ECEEFCF3B1 /* FlightTelemetry.swift */; };
 		8C52CBFBAB3479587AFA5088 /* CrowsPupilApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06850FA03391221D3A031B61 /* CrowsPupilApp.swift */; };
 		9A489C444A3C9E2AE884144D /* PreflightChecklistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48F162D80B4B30046257D94A /* PreflightChecklistView.swift */; };
 		B39BCD13F88175D5EB0AB785 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7816C6CEFCD294567E1ACA1E /* RootView.swift */; };
 		C27873EC479F36DCA27497EC /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8664C6ADB73EB0697D194834 /* Theme.swift */; };
+		C7F74310CFA0AA57DFB4324C /* FlightTelemetryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0ADD6E3030AA6763DDD3349F /* FlightTelemetryTests.swift */; };
+		D66C8089258583325DA51C74 /* MockTelemetrySourceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBF645279077F5302B004C56 /* MockTelemetrySourceTests.swift */; };
 		E48A340F1E310487D90EEB6E /* ShotPreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B34C46D028CB2D8847A342B /* ShotPreset.swift */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		E28618345181CDB9B48A01CB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EFCBE685CD9CCB8535D7455E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 22EA6F5DE628B8304D2982A0;
+			remoteInfo = CrowsPupil;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		06850FA03391221D3A031B61 /* CrowsPupilApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrowsPupilApp.swift; sourceTree = "<group>"; };
+		0ADD6E3030AA6763DDD3349F /* FlightTelemetryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightTelemetryTests.swift; sourceTree = "<group>"; };
+		140CD1C556F0AB90FF2D1AB2 /* DataDefaultsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataDefaultsTests.swift; sourceTree = "<group>"; };
 		3EDC0F66570BED110A40FC77 /* TelemetryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelemetryView.swift; sourceTree = "<group>"; };
 		4805DD5723956C1F88FFF74B /* ChecklistItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecklistItem.swift; sourceTree = "<group>"; };
 		48F162D80B4B30046257D94A /* PreflightChecklistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreflightChecklistView.swift; sourceTree = "<group>"; };
 		4B34C46D028CB2D8847A342B /* ShotPreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotPreset.swift; sourceTree = "<group>"; };
 		6447066396A1967933D263BD /* CrowsPupil.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CrowsPupil.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7816C6CEFCD294567E1ACA1E /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		7D3CBCFE8B2424733C296760 /* CrowsPupilTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = CrowsPupilTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		8664C6ADB73EB0697D194834 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
 		B4965754556FFC3A08C2A6BE /* ShotListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShotListView.swift; sourceTree = "<group>"; };
+		BBF645279077F5302B004C56 /* MockTelemetrySourceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockTelemetrySourceTests.swift; sourceTree = "<group>"; };
 		C0B415525B65D6ECEEFCF3B1 /* FlightTelemetry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlightTelemetry.swift; sourceTree = "<group>"; };
 		D859716D76B4C269050CD331 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -60,8 +77,19 @@
 			isa = PBXGroup;
 			children = (
 				6447066396A1967933D263BD /* CrowsPupil.app */,
+				7D3CBCFE8B2424733C296760 /* CrowsPupilTests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		523366544A087A65A28DCFB7 /* CrowsPupilTests */ = {
+			isa = PBXGroup;
+			children = (
+				140CD1C556F0AB90FF2D1AB2 /* DataDefaultsTests.swift */,
+				0ADD6E3030AA6763DDD3349F /* FlightTelemetryTests.swift */,
+				BBF645279077F5302B004C56 /* MockTelemetrySourceTests.swift */,
+			);
+			path = CrowsPupilTests;
 			sourceTree = "<group>";
 		};
 		A0B0759EBD2A13FE8F45A1A8 /* Sources */ = {
@@ -76,6 +104,7 @@
 			isa = PBXGroup;
 			children = (
 				02BC90DBDCE435F1707AF0AC /* CrowsPupil */,
+				523366544A087A65A28DCFB7 /* CrowsPupilTests */,
 				3D23BA6A9D72DEB9291EC4E2 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -110,6 +139,24 @@
 			productReference = 6447066396A1967933D263BD /* CrowsPupil.app */;
 			productType = "com.apple.product-type.application";
 		};
+		89BBE51695C7E2307FE295B0 /* CrowsPupilTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 39AFF1327314020E651BA1A4 /* Build configuration list for PBXNativeTarget "CrowsPupilTests" */;
+			buildPhases = (
+				640A82561B450443D4E95C12 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1FF4E3B719690265BCFEE9AC /* PBXTargetDependency */,
+			);
+			name = CrowsPupilTests;
+			packageProductDependencies = (
+			);
+			productName = CrowsPupilTests;
+			productReference = 7D3CBCFE8B2424733C296760 /* CrowsPupilTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -136,6 +183,7 @@
 			projectRoot = "";
 			targets = (
 				22EA6F5DE628B8304D2982A0 /* CrowsPupil */,
+				89BBE51695C7E2307FE295B0 /* CrowsPupilTests */,
 			);
 		};
 /* End PBXProject section */
@@ -157,7 +205,25 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		640A82561B450443D4E95C12 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C2A334ABC084E6E6A26A69A /* DataDefaultsTests.swift in Sources */,
+				C7F74310CFA0AA57DFB4324C /* FlightTelemetryTests.swift in Sources */,
+				D66C8089258583325DA51C74 /* MockTelemetrySourceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1FF4E3B719690265BCFEE9AC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 22EA6F5DE628B8304D2982A0 /* CrowsPupil */;
+			targetProxy = E28618345181CDB9B48A01CB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		4FA1F99D6A5425CD3602827B /* Release */ = {
@@ -216,6 +282,23 @@
 			};
 			name = Release;
 		};
+		9EA494B2EB711A82B47B9891 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ghostintheprompt.crowspupil.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CrowsPupil.app/CrowsPupil";
+			};
+			name = Release;
+		};
 		AC9E62F6CD108B609B239D5C /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -231,6 +314,23 @@
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
+		};
+		D4A2018E575DEC071989F06D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ghostintheprompt.crowspupil.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CrowsPupil.app/CrowsPupil";
+			};
+			name = Debug;
 		};
 		D8FF03D303AC57C6D4A67EDB /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -314,6 +414,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		39AFF1327314020E651BA1A4 /* Build configuration list for PBXNativeTarget "CrowsPupilTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D4A2018E575DEC071989F06D /* Debug */,
+				9EA494B2EB711A82B47B9891 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
 		B65246A34F56A85AAC6B5429 /* Build configuration list for PBXNativeTarget "CrowsPupil" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
