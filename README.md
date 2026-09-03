@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="icon.png" width="500" alt="CrowsPupil Icon">
+</p>
+
+<p align="center">
   <h1 align="center">CrowsPupil</h1>
   <p align="center"><i>A minimal, sun-readable flight companion. Not another app between you and the shot.</i></p>
 </p>
